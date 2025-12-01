@@ -9,8 +9,8 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as DotDashboardDashboardRouteImport } from './routes/dashboard/dashboard'
-import { Route as DotUsersUsersListUsersListRouteImport } from './routes/users/users-list/users-list'
+import { Route as DotDashboardDashboardRouteImport } from '@/pages/Dashboard/Dashboard.tsx'
+import { Route as DotUsersUsersListUsersListRouteImport } from '@/pages/UsersList/UsersList.tsx'
 
 const DotDashboardDashboardRoute = DotDashboardDashboardRouteImport.update({
   id: '/',

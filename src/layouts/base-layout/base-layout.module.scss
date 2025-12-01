@@ -1,3 +1,4 @@
+/* base-layout.module.scss */
 .app-layout {
   min-height: 100vh;
 
@@ -25,6 +26,16 @@
     .app-menu {
       flex: 1;
       min-width: 0;
+
+      .ant-menu-item-selected {
+        background-color: #1890ff !important;
+        color: #fff !important;
+        border-radius: 4px !important;
+      }
+
+      .ant-menu-item-selected a {
+        color: #fff !important;
+      }
     }
   }
 

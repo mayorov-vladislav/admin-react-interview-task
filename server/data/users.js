@@ -993,8 +993,8 @@ export default [
     lastName: 'Richard',
     email: 'washley@zoznam.sk',
     status: 'pending',
-    createdAt: '2025-04-11',
-    updatedAt: '2026-03-23',
+    createdAt: '2024-04-11',
+    updatedAt: '2024-03-23',
     address: {
       street: 'Medzierka 88',
       city: 'Bzovík',
